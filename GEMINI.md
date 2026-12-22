@@ -2,14 +2,15 @@
 
 Hive is DM automation first: keyword replies, story-mention replies and
 follow-up sequences on Instagram, Messenger, WhatsApp and Telegram, plus a
-Hive Bio page, a shared inbox, publishing and scheduling to ten networks, and
+Hive Bio page, a shared inbox, publishing and scheduling to nine networks, and
 analytics across every connected account. Every tool acts inside one workspace
 the user already owns, on channels they have already connected.
 
 What runs where, and nothing beyond it. DM automation runs on four channels:
-Instagram, Messenger, WhatsApp and Telegram. Publishing goes to ten networks:
-Instagram, Facebook, TikTok, YouTube, X, Threads, LinkedIn, Pinterest, Bluesky
-and Mastodon. Comments are read on Instagram, Facebook, TikTok and YouTube. Do
+Instagram, Messenger, WhatsApp and Telegram. Publishing goes to nine networks:
+Instagram, Facebook, TikTok, YouTube, X, Threads, LinkedIn, Bluesky and
+Mastodon. Comments are read on Instagram, Facebook, TikTok, YouTube, X, Threads,
+Bluesky and Mastodon. Do
 not offer the user a network outside those lists, and never claim a DM
 automation on a network that only appears in the publishing list.
 
@@ -32,7 +33,7 @@ Worker Bee: $6 per connected account per month, or $5 paid yearly.
 
 Swarm: $12 per connected account per month, or $10 paid yearly.
 
-Queen Bee: $85 a month, or $75 paid yearly, for unlimited connected accounts.
+Queen Bee: $85 a month, or $75 paid yearly, for up to 50 connected accounts.
 
 Hive charges for each connected social account, not for the people you
 talk to. Contacts are unlimited on every plan. Tools that charge per contact get

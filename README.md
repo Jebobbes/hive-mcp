@@ -1,7 +1,7 @@
 # Hive
 
 **DM automation first**, then a Hive Bio page, a shared inbox, publishing
-and scheduling to ten networks, and every connected account's analytics in one
+and scheduling to nine networks, and every connected account's analytics in one
 view.
 
 This repository is the connector package. It tells an AI assistant where Hive
@@ -37,7 +37,7 @@ Worker Bee: $6 per connected account per month, or $5 paid yearly.
 
 Swarm: $12 per connected account per month, or $10 paid yearly.
 
-Queen Bee: $85 a month, or $75 paid yearly, for unlimited connected accounts.
+Queen Bee: $85 a month, or $75 paid yearly, for up to 50 connected accounts.
 
 Hive charges for each connected social account, not for the people you
 talk to. Contacts are unlimited on every plan. Tools that charge per contact get
@@ -72,14 +72,15 @@ tracking and social listening.
 **DM automation runs on four channels**: Instagram, Messenger, WhatsApp and
 Telegram.
 
-**Publishing goes to ten networks**: Instagram, Facebook, TikTok, YouTube, X,
-Threads, LinkedIn, Pinterest, Bluesky and Mastodon.
+**Publishing goes to nine networks**: Instagram, Facebook, TikTok, YouTube, X,
+Threads, LinkedIn (personal profiles), Bluesky and Mastodon.
 
-**Comments are read on four**: Instagram, Facebook, TikTok and YouTube.
+**Comments and replies are read on eight**: Instagram, Facebook, TikTok, YouTube, X,
+Threads, Bluesky and Mastodon. TikTok comments need a TikTok Business account.
 
 ## What this connector gives an assistant
 
-239 tools: 98 that only read, 141 that change something. They cover the DM
+More than 270 tools. Some only read and some change something. They cover the DM
 automations, the shared inbox, approval workflows, publishing and scheduling,
 campaigns and tags, cross-account analytics and best-time evidence, saved
 reports, competitor tracking and social listening.

@@ -20,7 +20,7 @@ export class Hive implements INodeType {
 		group: ['output'],
 		version: 1,
 		subtitle: '={{$parameter["operation"]}}',
-		description: 'Automate DMs on Instagram, Messenger, WhatsApp and Telegram, then publish, schedule and analyse across ten networks. Free 14 days, no card, then from $6 per connected account per month.',
+		description: 'Automate DMs on Instagram, Messenger, WhatsApp and Telegram, then publish, schedule and analyse across nine networks. Free 14 days, no card, then from $6 per connected account per month.',
 		defaults: { name: 'Hive' },
 		inputs: ['main'],
 		outputs: ['main'],

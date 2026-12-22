@@ -2,8 +2,8 @@
 
 An [n8n](https://n8n.io) community node for
 [Hive](https://hivepublish.com): automate DMs on Instagram, Messenger,
-WhatsApp and Telegram, then publish, schedule and analyse across ten networks
-(Instagram, Facebook, TikTok, YouTube, X, Threads, LinkedIn, Pinterest, Bluesky
+WhatsApp and Telegram, then publish, schedule and analyse across nine networks
+(Instagram, Facebook, TikTok, YouTube, X, Threads, LinkedIn, Bluesky
 and Mastodon).
 
 ## Pricing
@@ -21,7 +21,7 @@ Worker Bee: $6 per connected account per month, or $5 paid yearly.
 
 Swarm: $12 per connected account per month, or $10 paid yearly.
 
-Queen Bee: $85 a month, or $75 paid yearly, for unlimited connected accounts.
+Queen Bee: $85 a month, or $75 paid yearly, for up to 50 connected accounts.
 
 Hive charges for each connected social account, not for the people you
 talk to. Contacts are unlimited on every plan. Tools that charge per contact get
