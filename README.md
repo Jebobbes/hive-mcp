@@ -22,6 +22,15 @@ through that connector, inside the Hive workspace you sign in to with
 OAuth, and only with the permissions you approve there. It sends nothing to any
 other address, and it never asks for or stores a password.
 
+## Other AI models that write results
+
+Some Hive actions send your request to another AI model, and that model writes the answer, not the assistant you are chatting with. These companies run the models:
+
+- **Anthropic (Claude)** and **Google (Gemini)** write suggested replies, test replies, automation drafts, automation AI replies, captions and ideas. In Short Form Studio, Anthropic's Claude picks the clips and writes their short texts.
+- **ElevenLabs** turns a video's speech into text for subtitles in Short Form Studio, with Google as the backup.
+
+If your workspace has connected its own AI provider and you choose it, that provider receives the request and writes the answer instead. The text needed for the action, which can include messages from people who contacted you, is sent to the company that runs the model. Details: https://hivepublish.com/privacy
+
 ## Pricing
 
 Free for 14 days with no card, on one connected account. After that,

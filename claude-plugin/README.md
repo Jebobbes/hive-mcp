@@ -28,9 +28,18 @@ Writes are marked for confirmation in the AI client. Hive adds exact-action appr
 
 For current pricing, trial terms and plan-specific capabilities, read Hive's product information tools or https://hivepublish.com/ai-info. This plugin does not embed a price or network count that can become stale.
 
+## Other AI models that write results
+
+Some Hive actions send your request to another AI model, and that model writes the answer, not the assistant you are chatting with. These companies run the models:
+
+- **Anthropic (Claude)** and **Google (Gemini)** write suggested replies, test replies, automation drafts, automation AI replies, captions and ideas. In Short Form Studio, Anthropic's Claude picks the clips and writes their short texts.
+- **ElevenLabs** turns a video's speech into text for subtitles in Short Form Studio, with Google as the backup.
+
+If your workspace has connected its own AI provider and you choose it, that provider receives the request and writes the answer instead. The text needed for the action, which can include messages from people who contacted you, is sent to the company that runs the model. Details: https://hivepublish.com/privacy
+
 ## Branding and updates
 
-This plugin is version 1.1.4 and retains the `hive-publish` identity and existing `Jebobbes/hive-mcp` source. The packaged icon is `./logo.png`, containing the official Hive bee. The remote MCP server separately declares its icon at https://hivepublish.com/connector-icon-512.png. Anthropic's directory keeps its own reviewed listing metadata and uploaded-image state. The package does not claim it can override an expired uploaded image or approve pending directory edits.
+This plugin is version 1.1.9 and retains the `hive-publish` identity and existing `Jebobbes/hive-mcp` source. The packaged icon is `./logo.png`, containing the official Hive bee. The remote MCP server separately declares its icon at https://hivepublish.com/connector-icon-512.png. Anthropic's directory keeps its own reviewed listing metadata and uploaded-image state. The package does not claim it can override an expired uploaded image or approve pending directory edits.
 
 The hosted MCP server, plugin package and directory listing have independent versions and approval histories. Deploying Hive does not publish a new plugin package, approve directory metadata, update every installed copy or expand a saved OAuth grant. Anthropic follows the existing submission's tracked branch or tag and scans new commits. A GitHub push webhook can accelerate that scan, but scheduled checks also exist. No build or polling job is needed in this package.
 
