@@ -1,5 +1,3 @@
-<p><img src="logo.png" width="96" height="96" alt="Hive bee"></p>
-
 # Hive
 
 Official Hive plugin, maintained by Yoav through the `Jebobbes` GitHub account. This package contains connector configuration and agent guidance. Hive's application source and credentials are not included.
@@ -17,6 +15,21 @@ Official Hive plugin, maintained by Yoav through the `Jebobbes` GitHub account. 
 Install the Hive plugin or add its separately listed MCP connector. Enable Hive's MCP server, sign in to Hive and select your workspace. Review and approve the requesting client's permissions. Both use the same hosted endpoint. The plugin adds the guidance in `skills/hive/SKILL.md`; the connector exposes the permitted live tools.
 
 For Claude Code, `.claude-plugin/plugin.json` declares `./.mcp.json` and `./skills/`. The remote MCP configuration uses HTTP and contains no authorization header, credential, local command or startup script. Hive's protected OAuth connection handles sign-in. Existing connections need reconnection only when the person chooses to grant newly requested permissions. Refresh tool discovery after reconnection or a permission change. An empty workspace cannot supply historical social-account metrics.
+
+## Examples to try
+
+- "Show me which posts did best on my Instagram this month, and what they have in common."
+- "Write a post about our new class, show it to me, and schedule it for Tuesday at 18:00 after I approve."
+- "When someone comments PRICE on my latest reel, send them the link in a private message. Prepare it and show me before it goes live."
+- "Add a button to my Hive Bio page that opens our booking page."
+
+## If something does not work
+
+- **No tools appear, or Hive asks you to sign in again:** open the Hive connector in Claude, connect again and sign in to Hive.
+- **Claude sees no social accounts:** connect a social account in Hive first, at https://hivepublish.com.
+- **Hive says a permission is missing:** connect again and tick that permission, or ask your workspace owner.
+- **An action asks for approval:** open the Hive link it returns, check the action and approve it there.
+- **Still stuck:** write to support@hivepublish.com.
 
 ## Current capabilities
 
@@ -39,7 +52,7 @@ If your workspace has connected its own AI provider and you choose it, that prov
 
 ## Branding and updates
 
-This plugin is version 1.1.9 and retains the `hive-publish` identity and existing `Jebobbes/hive-mcp` source. The packaged icon is `./logo.png`, containing the official Hive bee. The remote MCP server separately declares its icon at https://hivepublish.com/connector-icon-512.png. Anthropic's directory keeps its own reviewed listing metadata and uploaded-image state. The package does not claim it can override an expired uploaded image or approve pending directory edits.
+The Hive bee is the official Hive mark. Anthropic's directory keeps its own reviewed listing metadata. This package does not claim it can approve pending directory edits.
 
 The hosted MCP server, plugin package and directory listing have independent versions and approval histories. Deploying Hive does not publish a new plugin package, approve directory metadata, update every installed copy or expand a saved OAuth grant. Anthropic follows the existing submission's tracked branch or tag and scans new commits. A GitHub push webhook can accelerate that scan, but scheduled checks also exist. No build or polling job is needed in this package.
 
