@@ -30,7 +30,7 @@ For current pricing, trial terms and plan-specific capabilities, read Hive's pro
 
 ## Branding and updates
 
-This plugin is version 1.1.4 and retains the `hive-publish` identity and existing `Jebobbes/hive-mcp` source. The packaged icon is `./logo.png`, containing the official Hive bee. The remote MCP server separately declares its icon at https://hivepublish.com/connector-icon-512.png. Anthropic's directory keeps its own reviewed listing metadata and uploaded-image state. The package does not claim it can override an expired uploaded image or approve pending directory edits.
+This plugin retains the `hive-publish` identity and existing `Jebobbes/hive-mcp` source. The packaged icon is the official Hive bee. The remote MCP server separately declares its icon at https://hivepublish.com/connector-icon-512.png. Anthropic's directory keeps its own reviewed listing metadata and uploaded-image state. The package does not claim it can override an expired uploaded image or approve pending directory edits.
 
 The hosted MCP server, plugin package and directory listing have independent versions and approval histories. Deploying Hive does not publish a new plugin package, approve directory metadata, update every installed copy or expand a saved OAuth grant. Anthropic follows the existing submission's tracked branch or tag and scans new commits. A GitHub push webhook can accelerate that scan, but scheduled checks also exist. No build or polling job is needed in this package.
 
