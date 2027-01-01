@@ -2,7 +2,7 @@
   "name": "hive-publish",
   "displayName": "Hive",
   "description": "Manage DM automations and Hive Bio, plan and publish social posts, and read results in your connected Hive workspace.",
-  "version": "1.1.15",
+  "version": "1.1.16",
   "homepage": "https://hivepublish.com",
   "author": {
     "name": "ULPI Studios",
@@ -25,5 +25,11 @@
   "documentationUrl": "https://hivepublish.com/developers",
   "supportUrl": "https://hivepublish.com/developers",
   "termsOfServiceUrl": "https://hivepublish.com/terms",
-  "mcpServers": "./.mcp.json"
+  "skills": "./skills/",
+  "mcpServers": {
+    "hive": {
+      "type": "http",
+      "url": "https://hivepublish.com/api/mcp"
+    }
+  }
 }
