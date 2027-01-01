@@ -2,7 +2,7 @@
   "name": "hive-publish",
   "displayName": "Hive",
   "description": "Manage DM automations and Hive Bio, plan and publish social posts, and read results in your connected Hive workspace. Some Hive answers and drafts are written by other AI models, run by Anthropic (Claude) and Google (Gemini). ElevenLabs writes video subtitles.",
-  "version": "1.1.20",
+  "version": "1.1.21",
   "homepage": "https://hivepublish.com",
   "author": {
     "name": "ULPI Studios",

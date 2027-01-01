@@ -1,4 +1,4 @@
-<p><img src="logo.png" width="96" height="96" alt="Hive bee"></p>
+![Hive bee](logo.png)
 
 # Hive
 
