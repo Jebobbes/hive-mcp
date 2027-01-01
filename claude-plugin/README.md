@@ -1,45 +1,43 @@
-<p><img src="logo.png" width="96" height="96" alt="Hive bee"></p>
-
 # Hive
 
-Official Hive plugin, maintained by Yoav through the `Jebobbes` GitHub account. This package contains connector configuration and agent guidance. Hive's application source and credentials are not included.
+Hive is a social media workspace. This plugin connects Claude to your own Hive account, so you can plan and publish posts, build replies to comments and private messages, edit your Hive Bio page and read your results by asking in plain words.
 
-- Product: https://hivepublish.com
-- Documentation and support: https://hivepublish.com/developers
-- Privacy: https://hivepublish.com/privacy
-- Terms: https://hivepublish.com/terms
-- Publisher contact: yoav@hivepublish.com
-- Support: support@hivepublish.com
-- MCP endpoint: https://hivepublish.com/api/mcp
+Hive is made by ULPI Studios. The website, help pages, privacy policy and terms are linked from the plugin's listing.
 
-## Connect from Claude
+## What it contains
 
-Install the Hive plugin or add its separately listed MCP connector. Enable Hive's MCP server, sign in to Hive and select your workspace. Review and approve the requesting client's permissions. Both use the same hosted endpoint. The plugin adds the guidance in `skills/hive/SKILL.md`; the connector exposes the permitted live tools.
+- One connection to Hive's own online service. You sign in to Hive in your browser and choose which workspaces Claude may use.
+- One skill that teaches Claude how to work with Hive.
 
-For Claude Code, `.claude-plugin/plugin.json` declares `./.mcp.json` and `./skills/`. The remote MCP configuration uses HTTP and contains no authorization header, credential, local command or startup script. Hive's protected OAuth connection handles sign-in. Existing connections need reconnection only when the person chooses to grant newly requested permissions. Refresh tool discovery after reconnection or a permission change. An empty workspace cannot supply historical social-account metrics.
+The plugin has no program of its own and holds no passwords or keys. What you ask for, and any photo or video you add to a post, is sent to Hive so that Hive can do the work.
 
-## Current capabilities
+## Examples to try
 
-Start with `read_product_knowledge` and the live connection's tool list. Discover additional controls with `list_workspace_operations` and use only the operations and arguments it returns. Access depends on the connection's scopes, workspace role, plan, account access and each operation's readiness checks. No fixed tool count or plugin version proves every Hive screen, provider account or database prerequisite is ready.
+- "Show me which posts did best on my Instagram this month, and what they have in common."
+- "Write a post about our new class, show it to me, and schedule it for Tuesday at 18:00 after I approve."
+- "When someone comments PRICE on my latest reel, send them the link in a private message. Prepare it and show me before it goes live."
+- "Add a button to my Hive Bio page that opens our booking page."
 
-Available controls include DM automations (Honeycomb), Hive Bio, supported Inbox and workspace operations, content planning and publishing, and analytics. Media upload may require the client's file-transfer support or Hive's native uploader. Provider sign-in, credentials, card entry, passwords and security challenges stay in protected browser steps. Missing provider data stays missing; fixtures must not be presented as real activity.
+## Other AI models that write results
 
-Writes are marked for confirmation in the AI client. Hive adds exact-action approval when the connection's policy requires it, and administration always requires separate Hive approval. The AI cannot approve itself. Private text stays masked by default. A workspace owner or admin must enable both external-AI access and private-body sharing in Inbox privacy settings. Explicit requests for original Inbox text use only the permitted native reveal controls, with the connection's scopes, role checks, confirmation and access audit. Permitted private exports can also contain original information and follow their own scope, access, consent and audit requirements. Do not repeat an action to recover a large result or after an uncertain delivery warning.
+Some Hive actions pass your request to another AI model. That model writes the answer, not the assistant you are chatting with. These companies run the models:
 
-For current pricing, trial terms and plan-specific capabilities, read Hive's product information tools or https://hivepublish.com/ai-info. This plugin does not embed a price or network count that can become stale.
+- **Anthropic (Claude)** and **Google (Gemini)** write suggested replies, test replies, automation drafts, automatic replies, captions and ideas. In Short Form Studio, Anthropic's Claude picks the clips and writes their short texts.
+- **ElevenLabs** turns the speech in a video into subtitles in Short Form Studio. Google is the backup.
 
-## Branding and updates
+If your workspace has connected its own AI provider and you choose it, that provider receives the request and writes the answer instead. The text needed for the action goes to the company that runs the model. It can include messages from people who contacted you. Hive's privacy policy has the details.
 
-This plugin is version 1.1.4 and retains the `hive-publish` identity and existing `Jebobbes/hive-mcp` source. The packaged icon is `./logo.png`, containing the official Hive bee. The remote MCP server separately declares its icon at https://hivepublish.com/connector-icon-512.png. Anthropic's directory keeps its own reviewed listing metadata and uploaded-image state. The package does not claim it can override an expired uploaded image or approve pending directory edits.
+## What you control
 
-The hosted MCP server, plugin package and directory listing have independent versions and approval histories. Deploying Hive does not publish a new plugin package, approve directory metadata, update every installed copy or expand a saved OAuth grant. Anthropic follows the existing submission's tracked branch or tag and scans new commits. A GitHub push webhook can accelerate that scan, but scheduled checks also exist. No build or polling job is needed in this package.
+Every action that changes something is marked so that Claude can ask you first. Some actions also need your approval inside Hive, and Claude cannot approve for you. What Claude can see and do depends on your role, your plan and the access you gave it. Private messages stay hidden unless a workspace owner or admin allows them to be shared.
 
-## Reviewer access
+## If something does not work
 
-See `REVIEW.md`. Dedicated reviewer credentials must use the marketplace's secure review channel. They are never included in a public repository. Reviewer access is ready only after a real login, workspace selection, OAuth completion, permitted tool discovery and a permitted read succeed. A passing local package check is not proof of reviewer access or directory approval.
-
-`TOOL_LEDGER.md`, when present in the source repository, is a historical September test record. It does not establish today's tool count, first-attempt connection behavior or full provider coverage.
+- **Claude sees no social accounts:** connect one in Hive first, then ask again.
+- **Hive asks you to sign in again, or an access is missing:** connect Hive again in Claude and tick what you need, or ask your workspace owner.
+- **An action waits for approval:** open the Hive link in the chat, check the action and approve it there.
+- **Still stuck:** write to Hive support from the help page linked in the listing.
 
 ## License
 
-MIT. The Hive bee identifies Hive and is not permission to present another product as Hive.
+MIT. The Hive bee identifies Hive and may not be used to present another product as Hive.
